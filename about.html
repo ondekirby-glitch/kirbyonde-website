@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Tailwind</title>
+        <script src="https://cdn.tailwindcss.com"></script>
+    </head>
+    <body class="bg-gray-100">
+        <nav class="bg-gray-800 p-4">
+            <div class="container mx-auto flex justify-between items-center">
+                <a href="#" class="text-white font-bold text-lg">RORONOA ZORO</a>
+                <button id="menu-btn"  class="md:hidden text-white text-2xl focus:outline-none">☰</button>
+                <div id="menu" class="hidden md:flex space-x-6">
+                    <a href="index.html" class="text-white">Home</a>
+                    <a href="about.html" class="text-white">About</a>
+                    <a href="Contact.html" class="text-white">Contact</a>
+                              <a href="Services.html" class="text-white">Services</a>
+                </div>
+            </div>
+        </nav>
+
+        <div class="container mx-auto p-6 grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div>
+             
+                 <h2 class="text-2x1 font-bold mb-4">HIIIII!</h2>
+                                              <p class="mb-4">Roronoa Zoro, also known as “Pirate Hunter Zoro,” is one of the most iconic characters from the world-renowned anime and 
+manga series, One Piece. As the swordsman of the Straw Hat Pirates, Zoro is not just a character; he is a symbol of unwavering
+ determination, loyalty, and the pursuit of dreams.
+ His journey from a lone swordsman with a singular goal to becoming the right-hand
+ man of the future Pirate King is one of the most compelling narratives in the series.</p>
+            </div>
+            
+            <div class="flex justify-center">
+
+                <img src="roronoa.webp" alt="example" class="rounded shadow-lg max-w-xs">
+               
+  
+            </div>
+        </div>
+
+        <script>
+        const menuBtn = document.getElementById('menu-btn');
+        const menu = document.getElementById('menu');
+
+        menuBtn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+    </script>
+    </body>
+</html>
